@@ -1,4 +1,9 @@
-#name_validation{
+#name_error{
+    visibility: hidden;
+    color: red;
+}
+
+#age_error{
     visibility: hidden;
     color: red;
 }

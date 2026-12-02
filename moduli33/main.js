@@ -10,3 +10,16 @@ function namevalidation(){
         return false;
     }
 }
+
+function agevalidation(){
+    var age=document.getElementById("age").value
+    var valid_age_regex = /^[0-100]+$/
+
+    if(age.match(valid_age_regex)){
+        return true;
+    }else{
+        document.getElementById("age_error").style.visibility="visible"
+        document.getElementById("age").style.borderColor="red"
+        return false;
+    }
+}
